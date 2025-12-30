@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My College Event</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Internal CSS -->
+    <style>
+        /* Internal CSS - Medium precedence */
+        .highlight {
+            color: #2c3e50;
+            font-weight: bold;
+            background-color: #f9e79f;
+            padding: 5px;
+        }
+        
+        #event-details {
+            background-color: #ebf5fb;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .event-list {
+            background-color: #e8f8f5;
+            padding: 15px;
+            border-left: 4px solid #1abc9c;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Header Section -->
+    <header>
+        <h1>My College Event</h1>
+        <p class="subtitle">Annual Tech Fest 2025</p>
+    </header>
+    
+    <!-- Description Section -->
+    <section class="description">
+        <h2>About the Event</h2>
+        <p>
+            Welcome to our <span class="highlight">Annual Tech Fest 2025</span>, the most anticipated 
+            event of the year! This three-day extravaganza brings together students, faculty, and 
+            industry professionals to celebrate innovation, creativity, and technology.
+        </p>
+        <p>
+            Join us for workshops, competitions, exhibitions, and networking opportunities that will 
+            enhance your skills and broaden your horizons. This year's theme is 
+            <span style="color: #e74c3c; font-weight: bold; font-size: 18px;">"Innovation for Tomorrow"</span> 
+            <!-- ☝️ Inline CSS - Highest precedence -->
+        </p>
+    </section>
+    
+    <!-- Event Details Section -->
+    <section id="event-details">
+        <h2>Event Details</h2>
+        <p><strong>Date:</strong> March 15-17, 2025</p>
+        <p><strong>Venue:</strong> Main Campus Auditorium</p>
+        <p><strong>Time:</strong> 9:00 AM - 6:00 PM</p>
+        <p><strong>Entry:</strong> Free for all students</p>
+    </section>
+    
+    <!-- Activities Section with List -->
+    <section class="activities">
+        <h2>Event Activities</h2>
+        
+        <div class="event-list">
+            <h3>Day 1 - Workshops</h3>
+            <ul>
+                <li>Web Development Bootcamp</li>
+                <li>AI & Machine Learning Introduction</li>
+                <li>Mobile App Development</li>
+                <li>Cloud Computing Essentials</li>
+            </ul>
+        </div>
+        
+        <div class="event-list">
+            <h3>Day 2 - Competitions</h3>
+            <ol>
+                <li>Hackathon (24 hours)</li>
+                <li>Coding Challenge</li>
+                <li>Project Exhibition</li>
+                <li>Tech Quiz</li>
+            </ol>
+        </div>
+        
+        <div class="event-list">
+            <h3>Day 3 - Guest Lectures</h3>
+            <ul class="special-list">
+                <li>Industry Trends & Future Technology</li>
+                <li>Career Guidance Session</li>
+                <li>Startup Stories & Entrepreneurship</li>
+                <li>Networking & Awards Ceremony</li>
+            </ul>
+        </div>
+    </section>
+    
+    <!-- Registration Section -->
+    <section class="registration">
+        <h2>How to Register</h2>
+        <p class="note">
+            Registration is now open! Visit the college website or contact the organizing committee 
+            to secure your spot. Limited seats available for workshops.
+        </p>
+        <p style="text-align: center; font-size: 20px; color: #27ae60; font-weight: bold;">
+            Don't miss this amazing opportunity!
+            <!-- ☝️ Another inline CSS example showing highest precedence -->
+        </p>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 My College. All rights reserved.</p>
+        <p>Contact: techfest@gitam.edu | Phone: 1234567890</p>
+    </footer>
+    
+</body>
+</html>

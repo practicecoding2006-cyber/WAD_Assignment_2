@@ -1,0 +1,166 @@
+/* External CSS - Lowest precedence (but applies globally) */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* Header Styles - Element Selector */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #16a085;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+/* Class Selector - Subtitle */
+.subtitle {
+    font-size: 1.2em;
+    font-weight: 300;
+    font-style: italic;
+}
+
+/* Paragraph Styles - Element Selector */
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.05em;
+}
+
+/* Section Styles - Element Selector */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Class Selector - Description Section */
+.description {
+    background: linear-gradient(to right, #ffeaa7, #fdcb6e);
+    border-left: 5px solid #e17055;
+}
+
+/* List Styles - Element Selector */
+ul {
+    list-style-type: square;
+    margin-left: 30px;
+    color: #2c3e50;
+}
+
+ol {
+    list-style-type: decimal;
+    margin-left: 30px;
+    color: #2c3e50;
+}
+
+li {
+    margin-bottom: 8px;
+    padding: 5px;
+    font-size: 1.05em;
+}
+
+li:hover {
+    background-color: #ecf0f1;
+    cursor: pointer;
+}
+
+/* Class Selector - Special List */
+.special-list {
+    list-style-type: circle;
+    color: #8e44ad;
+}
+
+.special-list li {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+/* Class Selector - Activities Section */
+.activities {
+    background-color: #fff;
+}
+
+/* Class Selector - Registration Section */
+.registration {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path fill="%23e8f5e9" d="M0,64L48,69.3C96,75,192,85,288,80C384,75,480,53,576,48C672,43,768,53,864,58.7C960,64,1056,64,1152,58.7L1200,56L1200,120L1152,120C1056,120,960,120,864,120C768,120,672,120,576,120C480,120,384,120,288,120C192,120,96,120,48,120L0,120Z"></path></svg>');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-color: #e8f5e9;
+}
+
+/* Class Selector - Note */
+.note {
+    background-color: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    margin: 15px 0;
+    font-style: italic;
+}
+
+/* Footer Styles - Element Selector */
+footer {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px 0;
+    text-align: center;
+}
+
+/* Strong text - Element Selector */
+strong {
+    color: #e74c3c;
+    font-weight: 600;
+}
+
+/* Demonstrating CSS Precedence:
+   1. Inline CSS (highest) - applied directly in HTML with style=""
+   2. Internal CSS (medium) - defined in <style> tag in <head>
+   3. External CSS (lowest) - this file
+   
+   Example: The theme text uses inline CSS which overrides any internal or external styling
+*/
